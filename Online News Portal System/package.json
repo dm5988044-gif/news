@@ -1,0 +1,16 @@
+{
+  "name": "online-news-portal-system",
+  "version": "1.0.0",
+  "description": "Online News Portal System implementing User Management, News Management, Publishing Workflow, Search & Display, Comments & Feedback, Notifications, and Administration.",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/portal.test.js"
+  },
+  "keywords": ["news-portal", "sqlite", "nodejs", "editorial"],
+  "author": "Divyanshu Mishra (13000124013)",
+  "license": "MIT"
+}
